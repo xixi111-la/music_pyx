@@ -3,6 +3,7 @@ import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.Ab
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { window } from '@kit.ArkUI';
 import { SAFE_TOP, SAFE_BOTTOM } from '../constants/index';
+import AVSessionManager from '../utils/AVSessionManager';
 
 
 const DOMAIN = 0x0000;

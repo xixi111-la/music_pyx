@@ -57,6 +57,7 @@ export class PlayState {
   title: string = '';				// 歌曲名称
   artist: string = '';			// 艺术家
   url: string = '';					// 歌曲URL
+  id: string='';
   playIndex: number = 0;		// 在播放列表中的索引
   time: number = 0; 				// 播放时间
   duration: number = 0; 		// 歌曲时长
